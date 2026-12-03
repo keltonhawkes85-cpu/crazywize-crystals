@@ -47,7 +47,10 @@ SPECIMEN DET">
 <body>
 <nav>
   <a href="../index.html">✨ CrazyWize Crystals</a>
-  <a class="back" href="../index.html">← Browse All Crystals</a>
+  <div style="display:flex;gap:16px;align-items:center;">
+    <a class="back" href="https://www.facebook.com/profile.php?id=61559586741726" target="_blank" rel="noopener">Facebook Page ↗</a>
+    <a class="back" href="../index.html">← Browse All Crystals</a>
+  </div>
 </nav>
 <div class="wrap">
   <div class="photo-box">
@@ -64,9 +67,12 @@ SPECIMEN DET">
       <span class="badge">Blue, Green, Silver, Gold, Black</span>
       
     </div>
-    <button class="cta-btn" onclick="claimItem()">Message CrazyWize Crystals on Facebook to Claim</button>
-    <button class="sec-btn" onclick="copyClaim()">Copy Claim Message (RC-134)</button>
-    <div class="toast" id="copiedMsg">✓ Copied claim message! Paste it in Messenger on the CrazyWize Crystals page.</div>
+    <button class="cta-btn" onclick="claimItem()">Message CrazyWize Crystals on Messenger to Claim</button>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <button class="sec-btn" style="flex:1;" onclick="copyClaim()">Copy Claim Message (RC-134)</button>
+      <a class="sec-btn" style="flex:1;text-align:center;text-decoration:none;" href="https://www.facebook.com/profile.php?id=61559586741726" target="_blank" rel="noopener">Visit CrazyWize Crystals Page</a>
+    </div>
+    <div class="toast" id="copiedMsg">✓ Copied claim message! Just press Paste (Ctrl+V) in Messenger.</div>
     <div class="desc">Artfully carved from genuine mineral material, this Triceratops Labradorite pairs playful lapidary craftsmanship with one-of-a-kind natural stone patterns. Feldspar mineral renowned for labradorescence—brilliant flashes of electric blue, gold, and teal light across twin crystal planes.
 
 SPECIMEN DETAILS
@@ -87,7 +93,7 @@ function copyClaim() {
 function claimItem() {
   navigator.clipboard.writeText(MSG);
   document.getElementById("copiedMsg").style.display = "block";
-  window.open("https://www.facebook.com/search/pages/?q=CrazyWize%20Crystals", "_blank");
+  window.open("https://www.facebook.com/messages/t/61559586741726", "_blank");
 }
 </script>
 </body>

@@ -56,7 +56,10 @@ Y">
 <body>
 <nav>
   <a href="../index.html">✨ CrazyWize Crystals</a>
-  <a class="back" href="../index.html">← Browse All Crystals</a>
+  <div style="display:flex;gap:16px;align-items:center;">
+    <a class="back" href="https://www.facebook.com/profile.php?id=61559586741726" target="_blank" rel="noopener">Facebook Page ↗</a>
+    <a class="back" href="../index.html">← Browse All Crystals</a>
+  </div>
 </nav>
 <div class="wrap">
   <div class="photo-box">
@@ -73,9 +76,12 @@ Y">
       <span class="badge">Pink, Purple</span>
       <span class="badge" style="border-color:#a855f7;color:#e9d5ff;">UV fluorescent</span>
     </div>
-    <button class="cta-btn" onclick="claimItem()">Message CrazyWize Crystals on Facebook to Claim</button>
-    <button class="sec-btn" onclick="copyClaim()">Copy Claim Message (RC-213)</button>
-    <div class="toast" id="copiedMsg">✓ Copied claim message! Paste it in Messenger on the CrazyWize Crystals page.</div>
+    <button class="cta-btn" onclick="claimItem()">Message CrazyWize Crystals on Messenger to Claim</button>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;">
+      <button class="sec-btn" style="flex:1;" onclick="copyClaim()">Copy Claim Message (RC-213)</button>
+      <a class="sec-btn" style="flex:1;text-align:center;text-decoration:none;" href="https://www.facebook.com/profile.php?id=61559586741726" target="_blank" rel="noopener">Visit CrazyWize Crystals Page</a>
+    </div>
+    <div class="toast" id="copiedMsg">✓ Copied claim message! Just press Paste (Ctrl+V) in Messenger.</div>
     <div class="desc">A genuine, one-of-a-kind natural mineral specimen, this Ruby Corumdum in Verdite (UV Reactive) showcases authentic texture, color, and crystal character.
 
 SPECIMEN DETAILS
@@ -96,7 +102,7 @@ function copyClaim() {
 function claimItem() {
   navigator.clipboard.writeText(MSG);
   document.getElementById("copiedMsg").style.display = "block";
-  window.open("https://www.facebook.com/search/pages/?q=CrazyWize%20Crystals", "_blank");
+  window.open("https://www.facebook.com/messages/t/61559586741726", "_blank");
 }
 </script>
 </body>
